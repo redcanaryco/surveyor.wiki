@@ -9,7 +9,7 @@ Surveyor currently supports the following EDR platforms:
 - [VMware Carbon Black Enterprise EDR](https://github.com/redcanaryco/surveyor/wiki/VMware-Carbon-Black-Enterprise-EDR)
 - [Microsoft Defender for Endpoint]()
 
-[Get started with Surveyor]()
+[Get started with Surveyor](https://github.com/redcanaryco/surveyor/wiki/Getting-Started)
 
 To learn more about various ways to use Surveyor visit our [use cases]().
 
