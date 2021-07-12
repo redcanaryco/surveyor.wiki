@@ -15,4 +15,4 @@ To learn more about various ways to use Surveyor visit our [use cases]().
 
 To learn about updates and recent changes visit our [change log](). 
 
-If you'd like to contribute to Surveyor please visit our [contributing guidelines](contributing.md) to learn the best way. 
+If you'd like to contribute to Surveyor please visit our [contributing guidelines](https://github.com/redcanaryco/surveyor/wiki/Contributing) to learn the best way. 
