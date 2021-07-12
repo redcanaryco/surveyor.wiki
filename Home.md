@@ -13,6 +13,6 @@ Surveyor currently supports the following EDR platforms:
 
 To learn more about various ways to use Surveyor visit our [use cases]().
 
-To learn about updates and recent changes visit our [change log](). 
+To learn about updates and recent changes visit our [change log](https://github.com/redcanaryco/surveyor/wiki/Changelog). 
 
 If you'd like to contribute to Surveyor please visit our [contributing guidelines](https://github.com/redcanaryco/surveyor/wiki/Contributing) to learn the best way. 
