@@ -5,7 +5,7 @@ Surveyor is a Python utility that queries Endpoint Detection and Response produc
 EDR user interfaces and REST APIs provide direct access to events and processes and are very useful for real-time threat detection, digital forensics, and incident response (to name a few use cases). Surveyor is intended to provide high-level information about an environment, meeting use cases more closely aligned with inventory maintenance and proactive threat hunting.
 
 Surveyor currently supports the following EDR platforms: 
-- [VMware Carbon Black EDR]() 
+- [VMware Carbon Black EDR](https://github.com/redcanaryco/surveyor/wiki/VMware-Carbon-Black-EDR) 
 - [VMware Carbon Black Enterprise EDR](https://github.com/redcanaryco/surveyor/wiki/VMware-Carbon-Black-Enterprise-EDR)
 - [Microsoft Defender for Endpoint]()
 
