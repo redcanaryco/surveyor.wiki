@@ -6,7 +6,7 @@ EDR user interfaces and REST APIs provide direct access to events and processes 
 
 Surveyor currently supports the following EDR platforms: 
 - [VMware Carbon Black EDR]() 
-- [VMware Carbon Black Enterprise EDR]()
+- [VMware Carbon Black Enterprise EDR](https://github.com/redcanaryco/surveyor/wiki/VMware-Carbon-Black-Enterprise-EDR)
 - [Microsoft Defender for Endpoint]()
 
 [Get started with Surveyor]()
