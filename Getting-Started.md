@@ -1,53 +1,121 @@
-## Getting Started
+A guide to installing and using Surveyor.
 
-- Clone the repository from Github  
-    ```git clone https://github.com/redcanaryco/surveyor.git```
-- Change to the surveyor directory  
-     ```cd surveyor```  
-- Run setup.py to install all the required dependencies  
-  ```python setup.py``` 
+## Contents
 
-### Updating Existing Local Git Repos
+- [Contents](#contents)
+- [Prerequisites](#prerequisites)
+- [Install Surveyor](#install-surveyor)
+- [Save your Carbon Black® API credentials](#save-your-carbon-black-api-credentials)
+- [Save your Microsoft Defender for Endpoint API credentials](#save-your-microsoft-defender-for-endpoint-api-credentials)
+- [Run Surveyor](#run-surveyor)
 
-- We strongly recommend updating any existing local clones to point to the new repository URL. You can do this by using git remote on the command line:
-```git remote set-url origin https://github.com/redcanaryco/surveyor```
+## Prerequisites
 
-## Requirements
-In order to use Surveyor, you will need access to API tokens for the respective EDR platforms you are using. To find more in depth information about API credentials please visit the respective EDR pages. 
-- [VMware Carbon Black EDR]()
-- [VMware Carbon Black Enterprise EDR]()
-- [Microsoft Defender for Endpoint]()
+You need the following to use Surveyor:
 
- 
+- **Python 3**. You can download the latest version of Python [here](https://www.python.org/downloads/).
 
+## Install Surveyor
 
+You can download Surveyor directly from GitHub:
 
-## Using
+```sh
+git clone https://github.com/redcanaryco/surveyor.git
+```
 
-### Definition Files
-There are over a dozen predefined definition files that can be run out of the box against an environment. Definition files allow you to query an environment for a group of processes and/or hashes at a single time.  
-To run Surveyor using a predefined definition file, you’ll want to use the following command:  
-    ```./surveyor.py --deffile [DEFINITION FILE LOCATION]```  
-    Example: ```./surveyor.py --deffile definitions/file-transfer.json```  
+To install Surveyor, navigate to the Git repository and run the setup script:
 
-### Definition Directory
-Using the ```--defdir``` option, you can run Surveyor against an entire directory of definitions at once.  
-    ```./surveyor.py --defdir definitions```
+```sh
+cd surveyor
+python setup.py
+```
 
-### Output Location
-The default output file is located in the directory Surveyor is run and titled - survey.csv. You can use the ```--output``` option to specify a different location and name for surveyor output.  
+We recommend updating local clones of Surveyor to point to the new repository
+URL:
 
-### EDR
-By default surveyor will attempt to use Carbon Black Response to to run it's queries.   
-- If you would like to use it against a VMWare Enterprise EDR environment you must use the ```--threathunter``` option.  
-```./surveyor.py --threathunter --defdir definitions```
-- If you would like to use it against a Microsoft Defender for Endpoint environment you must use both the ```--atp``` option as well as provide the location of the credential file with the ```--creds``` option. 
+```sh
+git remote set-url origin https://github.com/redcanaryco/surveyor
+```
 
-### Query 
-If there is no current definition file or you want to search for something specific, you can use the ```--query``` option to provide a query. The query should mimic the same syntax that would be used in the GUI query.  
-   ```./surveyor.py --query 'process_name:explorer.exe AND username:joebob'```
+## Save your Carbon Black® API credentials
 
-### Profile
-To differentiate between different Carbon Black profiles add the ```--profile``` tag to the command line.  
-```./surveyor.py --profile``` 
+To use Surveyor with Carbon Black EDR products, you need to save your credential
+files. For in-depth instructions on creating and populating your API
+credentials, check the [cbapi repository](https://github.com/carbonblack/cbapi-python).
 
+Copy your credentials from the Carbon Black portal and save them to one of the
+following locations:
+
+- `/etc/carbonblack/`
+- `~/.carbonblack/`
+- `/[current working directory]/.carbonblack/`
+
+If your EDR platform is VMware Carbon Black EDR (formerly known as Carbon Black Response), name your credential file
+`credentials.response`. If your platform is VMware Carbon Black Cloud
+Enterprise, name the file `credentials.psc`.
+
+Unless otherwise specified with `--profile`, Surveyor uses the credentials and
+URL provided by the `[default]` header.
+
+## Save your Microsoft Defender for Endpoint API credentials
+
+To use Surveyor with Microsoft Defender for Endpoint, you need the following
+information from Defender:
+
+- `tenantId`
+- `appId`
+- `appSecret` **Note:** This is your application key.
+
+Detailed instructions on creating and saving these credentials can be found
+[here](https://docs.microsoft.com/en-us/microsoft-365/security/defender-endpoint/exposed-apis-create-app-webapp?view=o365-worldwide).
+**Tip:** Be sure to enable `AdvancedQuery.Read.All` in the API permissions.
+
+Save your credentials in an INI file like the following:
+
+```ini
+[default]
+tenantId=<ID>
+appId=<ID>
+appSecret=<key>
+```
+
+When you run Surveyor, specify the path of the INI file with the `--creds`
+option. Note that unless otherwise specified with `--profile`, Surveyor uses the
+credentials and URL provided by the `[default]` header.
+
+## Run Surveyor
+
+Surveyor comes with over a dozen pre-defined definition files you can use to
+query your environment. To Run Surveyor, run the following at the command line:
+
+```sh
+./surveyor.py --deffile <definition file>
+```
+
+Note that Surveyor attempts to query Carbon Black Response by default. To query
+VMware Carbon Black Cloud Enterprise, specify the `--threathunter` flag. To
+query Microsoft Defender for Endpoint, specify the `--defender` flag.
+
+Use the `--defdir` flag to run Surveyor against an entire directory of
+definition files at once:
+
+```sh
+./surveyor.py --defdir <directory>
+```
+
+Check your working directory for an output file named `survey.csv`. You can pass
+the `--output` flag to change the location of this CSV file.
+
+If you don't want to run an entire definition file, you can specify the `--query` flag to run only one query:
+
+```sh
+./surveyor.py --query '<query>`
+```
+
+Ensure that the query mimics the syntax of the GUI. For example, `'process_name:explorer.exe AND username:joebob'`.
+
+For additional help, specify the `--help` flag:
+
+```sh
+./surveyor.py --help
+```
