@@ -13,7 +13,7 @@ A guide to installing and using Surveyor.
 
 You need the following to use Surveyor:
 
-- **Python 3**. You can download the latest version of Python [here](https://www.python.org/downloads/).
+- **Python 3.9+**. You can download the latest version of Python [here](https://www.python.org/downloads/).
 
 ## Install Surveyor
 
@@ -57,7 +57,7 @@ Enterprise, name the file `credentials.psc`.
 Unless otherwise specified with `--profile`, Surveyor uses the credentials and
 URL provided by the `[default]` header.
 
-## Save your Microsoft Defender for Endpoint API credentials
+# Save your Microsoft Defender for Endpoint API credentials
 
 To use Surveyor with Microsoft Defender for Endpoint, you need the following
 information from Defender:
@@ -82,6 +82,22 @@ appSecret=<key>
 When you run Surveyor, specify the path of the INI file with the `--creds`
 option. Note that unless otherwise specified with `--profile`, Surveyor uses the
 credentials and URL provided by the `[default]` header.
+
+## Save your SentinelOne API Credentials
+To use Surveyor with SentinelOne, you need the following information from SentinelOne:
+- `API Key` for user with permission to execute Deep Visibility queries
+- `URL` of your SentinelOne server
+
+Save your configuration information in an INI file as follows:
+```
+[profile_name_here]
+url=<URL>
+token=<API KEY>
+```
+
+Alternatively, you can omit the `token` field and specify your API token via the environment variable `S1_TOKEN`. 
+
+When you run Surveyor, specify the path of the INI file with the --creds option (e.g. `py surveyor.py s1 --creds s1_creds.ini`). Note that unless otherwise specified with --profile, Surveyor uses the credentials and URL provided by the [default] header.
 
 ## Run Surveyor
 
