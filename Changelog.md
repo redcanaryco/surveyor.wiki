@@ -1,5 +1,12 @@
 ## What's New
 
+### March 2022
+- Support for SentinelOne
+- Refactor of the code base to make adding support for new products easier
+- Implemented logging
+- Resolved various outstanding issues
+- See PR #53 for more details
+
 ### July 2021
 - Support for Microsoft Defender for Endpoint
 - Colorful output
