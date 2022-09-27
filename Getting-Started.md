@@ -128,7 +128,7 @@ If you don't want to run an entire definition file, you can specify the `--query
 ./surveyor.py --query '<query>`
 ```
 
-Ensure that the query mimics the syntax of the GUI. For example, `'process_name:explorer.exe AND username:joebob'`.
+Ensure that the query mimics the syntax of the GUI. For example, Carbon Black Response queries will be of the form `'process_name:explorer.exe AND username:joebob'` whereas SentinelOne queries would look like `'FilePath containsCIS "explorer.exe" AND UserName containsCIS "joebob"'` 
 
 For additional help, specify the `--help` flag:
 
