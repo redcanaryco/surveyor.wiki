@@ -7,8 +7,9 @@ A guide to installing and using Surveyor.
 - [Install Surveyor](#install-surveyor)
 - [Save your Carbon Black® API credentials](#save-your-carbon-black-api-credentials)
 - [Save your Microsoft Defender for Endpoint API credentials](#save-your-microsoft-defender-for-endpoint-api-credentials)
+- [Save your SentinelOne API Credentials](#save-your-sentinelone-api-credentials)
 - [Run Surveyor](#run-surveyor)
-
+- [Surveyor Nuances](#surveyor-nuances)
 ## Prerequisites
 
 You need the following to use Surveyor:
@@ -57,7 +58,7 @@ Enterprise, name the file `credentials.psc`.
 Unless otherwise specified with `--profile`, Surveyor uses the credentials and
 URL provided by the `[default]` header.
 
-# Save your Microsoft Defender for Endpoint API credentials
+## Save your Microsoft Defender for Endpoint API credentials
 
 To use Surveyor with Microsoft Defender for Endpoint, you need the following
 information from Defender:
@@ -135,3 +136,6 @@ For additional help, specify the `--help` flag:
 ```sh
 ./surveyor.py --help
 ```
+
+## Surveyor Nuances
+- SentinelOne site and account IDs specified in the command line take precedence over what is found in the configuration file.
