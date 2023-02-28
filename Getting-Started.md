@@ -72,7 +72,13 @@ When you run Surveyor, the path of the credential file is automatically found an
 ### Carbon Black Cloud Enterprise EDR
 To use Surveyor with Carbon Black Cloud Enterprise EDR, you need to save your API credentials to a file. For in-depth instructions, check out [cbc-python-sdk](https://carbon-black-cloud-python-sdk.readthedocs.io/en/latest/getting-started/#authentication).
 
-**Tip:** Be sure to set the access level to `API` when generating the token.
+**Tip:** We recommended setting the access level to API when generating the token. However, if you need to be more granular, we have found the following permissions work and return appropriate results.
+  - Create, update, and delete custom watchlists and related reports and IOCs - Read
+  - Custom Detections - Feeds - Create,Read,Update,Delete
+  - Access and manage configuration settings to forward events - Read
+  - Access event and process data; create and cancel searches - Create,Read,Update,Delete
+  - Retrieve SHA-256 hash metadata of stored binaries - Read
+  - Unified Binary Store - File - Read 
 
 The credential file must be in one of the following locations:
 
