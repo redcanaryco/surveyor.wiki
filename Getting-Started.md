@@ -6,8 +6,8 @@ A guide to installing and using Surveyor.
 - [Prerequisites](#prerequisites)
 - [Install Surveyor](#install-surveyor)
 - [Set Up Credentials](#set-up-credentials)
-  - [Carbon Black EDR](#carbon-black-edr)
-  - [Carbon Black Cloud Enterprise EDR](#carbon-black-cloud-enterprise-edr)
+  - [VMware Carbon Black EDR](#vmware-carbon-black-edr)
+  - [VMware Carbon Black Cloud Enterprise EDR](#vmware-carbon-black-cloud-enterprise-edr)
   - [Microsoft Defender for Endpoint](#microsoft-defender-for-endpoint)
   - [SentinelOne](#sentinelone)
 - [Run Surveyor](#run-surveyor)
@@ -48,8 +48,8 @@ git remote set-url origin https://github.com/redcanaryco/surveyor
 
 ## Set Up Credentials
 
-### Carbon Black EDR
-To use Surveyor with Carbon Black EDR, you need to save your API credentials to a file. For in-depth instructions, check the [cbapi repository](https://github.com/carbonblack/cbapi-python).
+### VMware Carbon Black EDR
+To use Surveyor with VMware Carbon Black EDR, you need to save your API credentials to a file. For in-depth instructions, check the [cbapi repository](https://github.com/carbonblack/cbapi-python).
 
 The credential file must be in one of the following locations:
 
@@ -69,16 +69,10 @@ Unless otherwise specificed with the `--profile` parameter, Surveyor uses the cr
 
 When you run Surveyor, the path of the credential file is automatically found and doesn't need to be specified at run time.
 
-### Carbon Black Cloud Enterprise EDR
-To use Surveyor with Carbon Black Cloud Enterprise EDR, you need to save your API credentials to a file. For in-depth instructions, check out [cbc-python-sdk](https://carbon-black-cloud-python-sdk.readthedocs.io/en/latest/getting-started/#authentication).
+### VMware Carbon Black Cloud Enterprise EDR
+To use Surveyor with VMware Carbon Black Cloud Enterprise EDR, you need to save your API credentials to a file. For in-depth instructions, check out [cbc-python-sdk](https://carbon-black-cloud-python-sdk.readthedocs.io/en/latest/getting-started/#authentication).
 
-**Tip:** We recommended setting the access level to API when generating the token. However, if you need to be more granular, we have found the following permissions work and return appropriate results.
-  - Create, update, and delete custom watchlists and related reports and IOCs - Read
-  - Custom Detections - Feeds - Create,Read,Update,Delete
-  - Access and manage configuration settings to forward events - Read
-  - Access event and process data; create and cancel searches - Create,Read,Update,Delete
-  - Retrieve SHA-256 hash metadata of stored binaries - Read
-  - Unified Binary Store - File - Read 
+**Tip:** Be sure to set the access level to `API` when generating the token.
 
 The credential file must be in one of the following locations:
 
@@ -224,8 +218,8 @@ Surveyor attempts to query Carbon Black EDR by default. If you want to use a dif
 
 | Full Name | EDR Keyword |
 | --- | --- | 
-| Carbon Black Response | cbr | 
-| Carbon Black Cloud  | cbc |
+| VMware Carbon Black EDR | cbr | 
+| VMware Carbon Black Cloud Enterprise EDR  | cbc |
 | Microsoft Defender for Endpoint  | dfe | 
 | SentinelOne | s1 | 
 
