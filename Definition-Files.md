@@ -72,21 +72,21 @@ Generic format:
 
 **Note:** Surveyor uses Carbon Black EDR's naming convention for definition file fields.
 
-Field Name | Description | Carbon Black EDR | Carbon Black Enterprise EDR | Microsoft Defender for Endpoint | SentinelOne - Deep Visiblity
---- | --- | --- | --- | --- | ---
-query | Free-form query in the native EDR language | Supported | Supported | Supported | Supported
-process_name | File name of executing process | Supported | Supported | Supported | Supported
-cmdline | Command line of executing proccess | Supported | Supported | Supported | Supported
-product_name | Product name listed in binary metadata | Supported | Unsupported | Unsupported | Unsupported
-digsig_publisher | Digital signature publisher listed in binary metadata | Supported | Supported | Supported | Supported
-domain | Network connection to domain | Supported | Supported | Supported | Supported
-ipaddr | Network connection to IPv4 address | Supported | Supported | Supported | Supported
-filemod | Name (without or without path) of modified file | Supported | Unsupported* | Supported | Supported
-internal_name | Internal name listed in binary metadata | Supported | Supported | Supported | Supported
-company_name | Company name listed in binary metadata | Supported | Unsupported | Unsupported | Unsupported
-modload | Name (with or without path) of image loaded | Supported | Unsupported* | Unsupported* | Supported
-md5 | MD5 hash | Supported | Supported | Supported | Supported
-ipport | Network connection port | Supported | Unsupported* | Unsupported* | Unsupported*
-process_file_description | Display name of executing process | Unsupported | Unsupported | Unsupported | Supported
+Field Name | Description | Carbon Black EDR | Carbon Black Enterprise EDR | Microsoft Defender for Endpoint | SentinelOne - Deep Visiblity | SentinelOne - PowerQuery
+--- | --- | --- | --- | --- | --- | ---
+query | Free-form query in the native EDR language | Supported | Supported | Supported | Supported | Supported
+process_name | File name of executing process | Supported | Supported | Supported | Supported | Supported
+cmdline | Command line of executing proccess | Supported | Supported | Supported | Supported | Supported
+product_name | Product name listed in binary metadata | Supported | Unsupported | Unsupported | Unsupported | Unsupported
+digsig_publisher | Digital signature publisher listed in binary metadata | Supported | Supported | Supported | Supported | Supported
+domain | Network connection to domain | Supported | Supported | Supported | Supported | Supported
+ipaddr | Network connection to IPv4 address | Supported | Supported | Supported | Supported | Unsupported* 
+filemod | Name (without or without path) of modified file | Supported | Unsupported* | Supported | Supported | Supported
+internal_name | Internal name listed in binary metadata | Supported | Supported | Supported | Supported | Supported
+company_name | Company name listed in binary metadata | Supported | Unsupported | Unsupported | Unsupported | Unsupported
+modload | Name (with or without path) of image loaded | Supported | Unsupported* | Unsupported* | Supported | Supported
+md5 | MD5 hash | Supported | Supported | Supported | Supported | Unsupported*
+ipport | Network connection port | Supported | Unsupported* | Unsupported* | Unsupported* | Unsupported*
+process_file_description | Display name of executing process | Unsupported | Unsupported | Unsupported | Supported | Supported
 
 *Denotes EDR platform can support that field but Surveyor code needs to be updated
