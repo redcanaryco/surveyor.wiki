@@ -13,3 +13,9 @@ All about opening new pull requests.
 ## [Changelog](https://github.com/redcanaryco/surveyor/wiki/Changelog)
 
 Check out the latest updates to Surveyor here.
+
+## EDR-Specific Documentation
+- [Carbon Black EDR](https://github.com/redcanaryco/surveyor/wiki/Carbon-Black-EDR)
+- [Carbon Black Cloud Enterprise EDR](https://github.com/redcanaryco/surveyor/wiki/Carbon-Black-Cloud-Enterprise-EDR)
+- [Microsoft Defender for Endpoint](https://github.com/redcanaryco/surveyor/wiki/Microsoft-Defender-for-Endpoint)
+- [SentinelOne](https://github.com/redcanaryco/surveyor/wiki/SentinelOne)
