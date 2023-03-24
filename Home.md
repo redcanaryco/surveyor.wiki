@@ -15,7 +15,8 @@ All about opening new pull requests.
 Check out the latest updates to Surveyor here.
 
 ## EDR-Specific Documentation
-- [Carbon Black EDR](https://github.com/redcanaryco/surveyor/wiki/Carbon-Black-EDR)
-- [Carbon Black Cloud Enterprise EDR](https://github.com/redcanaryco/surveyor/wiki/Carbon-Black-Cloud-Enterprise-EDR)
+- [Cortex XDR](https://github.com/redcanaryco/surveyor/wiki/Cortex-XDR)
 - [Microsoft Defender for Endpoint](https://github.com/redcanaryco/surveyor/wiki/Microsoft-Defender-for-Endpoint)
 - [SentinelOne](https://github.com/redcanaryco/surveyor/wiki/SentinelOne)
+- [VMware Carbon Black EDR](https://github.com/redcanaryco/surveyor/wiki/VMware-Carbon-Black-EDR)
+- [VMware Carbon Black Cloud Enterprise EDR](https://github.com/redcanaryco/surveyor/wiki/VMware-Carbon-Black-Cloud-Enterprise-EDR)

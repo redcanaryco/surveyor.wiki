@@ -10,6 +10,7 @@ A guide to installing and using Surveyor.
   - [VMware Carbon Black Cloud Enterprise EDR](#vmware-carbon-black-cloud-enterprise-edr)
   - [Microsoft Defender for Endpoint](#microsoft-defender-for-endpoint)
   - [SentinelOne](#sentinelone)
+  - [Cortex XDR](#cortex-xdr)
 - [Run Surveyor](#run-surveyor)
   - [Query Parameters](#query-parameters)
     - [Syntax for a Single Definition File](#syntax-for-a-single-definition-file)
@@ -126,7 +127,7 @@ Unless otherwise specificed with the `--profile` parameter, Surveyor uses the cr
 
 ### SentinelOne
 To use Surveyor with SentinelOne, you need the following information from SentinelOne:
-- `API Key` for user with permission to execute Deep Visibility queries
+- `API Key` for user with permission to execute Deep Visibility queries and/or PowerQuery searches
 - `URL` of your SentinelOne server
 
 There is no required filename or file path for this credential INI file.
@@ -139,6 +140,26 @@ url=URL
 token=API KEY
 site_id=SITE_ID
 account_id=ACCOUNT_ID
+```
+
+### Cortex XDR
+To use Surveyor with Cortex XDR, you need the following information from Cortex:
+- `API Key` and `API Key ID` for user with permission to execute XQL searches
+- `Auth Type` of your API key. When generating your API key, you'll need to choose either `Standard` or `Advanced` authentication. Surveyor supports both.
+- `URL` of your Cortex XDR API. When generating your API key, you'll be given an FQDN which should then be formatted as `https://api-fqdnHERE` before saving in the credential file.
+
+Information on how to generate an API key can be found here: https://cortex-panw.stoplight.io/docs/cortex-xdr/3u3j0e7hcx8t1-get-started-with-cortex-xdr-ap-is
+
+There is no required filename or file path for this credential INI file.
+
+The file can contain multiple API credentials but each section must have a unique profile name and formatted like the following:
+
+```ini
+[PROFILE_NAME_HERE]
+url=URL
+api_key=API KEY
+api_key_id=API_KEY_ID
+auth_type=STANDARD_OR_ADVANCED
 ```
 
 **Important Notes**
