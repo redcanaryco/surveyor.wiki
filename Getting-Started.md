@@ -162,16 +162,10 @@ api_key_id=API_KEY_ID
 auth_type=STANDARD_OR_ADVANCED
 ```
 
-**Important Notes**
-- You can omit the `token` field and specify your API token via the environment variable `S1_TOKEN`
-- The fields `site_id` and `account_id` are optional and can also be set via a command line parameter
-  - Site and account IDs specified in the command line take precedence over what is found in the configuration file.
-  - If both an account ID and a site within that account is specified, the broader scope will be used for querying
-
 When you run Surveyor, specify the path of the INI file with the `--creds` option
 
 ```sh
-python surveyor.py YOUR_QUERY_PARAMETERS s1 --creds PATH_TO_CRED_FILE
+python surveyor.py YOUR_QUERY_PARAMETERS cortex --creds PATH_TO_CRED_FILE
 ```
 
 Unless otherwise specificed with the `--profile` parameter, Surveyor uses the credentials and URL provided by the `[default]` header.
