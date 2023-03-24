@@ -239,10 +239,11 @@ Surveyor attempts to query Carbon Black EDR by default. If you want to use a dif
 
 | Full Name | EDR Keyword |
 | --- | --- | 
-| VMware Carbon Black EDR | cbr | 
-| VMware Carbon Black Cloud Enterprise EDR  | cbc |
+| Cortex XDR | cortex |
 | Microsoft Defender for Endpoint  | dfe | 
 | SentinelOne | s1 | 
+| VMware Carbon Black EDR | cbr | 
+| VMware Carbon Black Cloud Enterprise EDR  | cbc |
 
 To view available EDR parameters, specify the `--help` flag as show below:
 
