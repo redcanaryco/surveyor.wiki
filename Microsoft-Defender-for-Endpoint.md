@@ -11,7 +11,6 @@ Nuances and common questions when using Microsoft Defender for Endpoint
 
 Surveyor builds queries to fit the format
 ```
-union DeviceProcessEvents, DeviceFileEvents, DeviceRegistryEvents, DeviceNetworkEvents, DeviceImageLoadEvents, DeviceFileCertificateInfo, DeviceEvents
 <INSERT_YOUR_QUERY_PARAMETERS>
 | <INSERT_FILTERS>
 | project DeviceName, AccountName, ProcessCommandLine, FolderPath, Timestamp
