@@ -86,7 +86,7 @@ internal_name | Internal name listed in binary metadata | Supported | Supported 
 company_name | Company name listed in binary metadata | Supported | Unsupported | Unsupported | Unsupported | Unsupported | Unsupported
 modload | Name (with or without path) of image loaded | Supported | Unsupported* | Unsupported* | Supported | Supported | Supported
 md5 | MD5 hash | Supported | Supported | Supported | Supported | Unsupported | Supported
-ipport | Network connection port | Supported | Unsupported* | Unsupported* | Unsupported* | Unsupported* | Supported
+ipport | Network connection port | Supported | Supported | Supported | Supported | Supported | Supported
 process_file_description | Display name of executing process | Unsupported | Unsupported | Unsupported | Supported | Supported | Unsupported
 sha256 | Supported | Unsupported* | Unsupported* | Unsupported* | Unsupported* | Unsupported* | Supported
 
