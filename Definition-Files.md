@@ -89,5 +89,6 @@ md5 | MD5 hash | Supported | Supported | Supported | Supported | Unsupported | S
 ipport | Network connection port | Supported | Supported | Supported | Supported | Supported | Supported
 process_file_description | Display name of executing process | Unsupported | Unsupported | Unsupported | Supported | Supported | Unsupported
 sha256 | Supported | Unsupported* | Unsupported* | Unsupported* | Unsupported* | Unsupported* | Supported
+regmod | Registry key or value | Supported | Supported | Supported | Supported | Supported | Supported
 
 *Denotes EDR platform can support that field but Surveyor code needs to be updated
