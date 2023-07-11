@@ -11,7 +11,6 @@ Nuances and common questions when using Cortex XDR
 
 Surveyor builds queries to fit the format
 ```
-dataset=xdr_data
 <INSERT_YOUR_QUERY_PARAMETERS>
 | <INSERT_FILTERS>
 | fields agent_hostname, action_process_image_path, action_process_username, action_process_image_command_line, actor_process_image_path, actor_primary_username, actor_process_command_line, event_id
