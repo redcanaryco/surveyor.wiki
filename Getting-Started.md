@@ -38,7 +38,7 @@ To install Surveyor, navigate to the Git repository and run the setup script:
 
 ```sh
 cd surveyor
-python setup.py
+python setup.py install
 ```
 
 The repo URL has recently changed so if you have an older local clone, we recommend updating your local copy to point to the new repository URL:
