@@ -10,7 +10,7 @@ All about definition files: what they are and how to write them.
 
 ## What Are They?
 
-Sigma rule files are collections of queries in YML format that are EDR-agnostic. This allows you to write more complex queries (as compared to definition files) that can be used across different products.
+Sigma rule files are collections of queries in YAML format that are EDR-agnostic. This allows you to write more complex queries (as compared to definition files) that can be used across different products.
 
 Use-cases include
 - Search for IOCs across all machines in an EDR platform
